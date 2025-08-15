@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: "Inter";
+  src: url(./assets/fonts/Inter-VariableFont_opsz,wght.ttf);
+  font-display: swap;
+}
+
+@theme {
+  --font-inter: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Primary */
+  --color-green-500: hsl(163, 72%, 41%);
+  --color-red-500: hsl(356, 69%, 56%);
+
+  --color-blue-600: hsl(208, 92%, 53%); /* facebook */
+  --color-blue-500: hsl(203, 89%, 53%); /* twitter */
+  --color-instagram-start: hsl(37, 97%, 70%);
+  --color-instagram-middle: hsl(5, 77%, 71%);
+  --color-instagram-end: hsl(329, 70%, 58%);
+  --color-red-700: hsl(348, 97%, 39%); /* youtube */
+
+  /* Dark theme */
+  --color-toggle-start: hsl(210, 79%, 56%);
+  --color-toggle-end: hsl(146, 68%, 55%);
+
+  /* Light theme */
+  --color-gray-400: hsl(230, 22%, 74%); /* toggle */
+  
+  /* Neutral */
+  /* Dark theme */
+  --color-gray-950: hsl(230, 17%, 14%); /* bg */
+  --color-gray-900: hsl(232, 19%, 15%); /* top bg pattern */
+  --color-navy-950: hsl(228, 28%, 20%); /* card bg */
+  /* gray-400 for text */
+  --color-white: hsl(0, 100%, 100%); /* text */
+  
+  /* Light theme */
+  /* white for bg */
+  --color-blue-50: hsl(225, 100%, 98%); /* top bg pattern */
+  --color-navy-50: hsl(227, 47%, 96%); /* card bg */
+  --color-gray-650: hsl(228, 12%, 44%); /* text */
+  /* gray-950 for text */
+  
+}
